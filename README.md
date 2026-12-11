@@ -18,14 +18,14 @@ An unbeatable Tic-Tac-Toe AI written in Python. It uses the **Minimax algorithm*
 Requires **Python 3**. No extra packages are needed: Tkinter comes with the standard Python installer on Windows and macOS. On Linux you may need to install it (`sudo apt install python3-tk`).
 
 ```bash
-git clone https://github.com/<your-username>/tictactoe-minimax-ai.git
-cd tictactoe-minimax-ai
+git clone https://github.com/abdullahshoukat978/Tic-Tac-Toe-MiniMax-Ai.git
+cd Tic-Tac-Toe-MiniMax-Ai
 
 # GUI version
 python tictactoe_gui.py
 
 # Terminal version
-python tictactoe.py
+python TicTacToe_28.py
 ```
 
 In the terminal version, enter the row and column (1 to 3) for your move.
@@ -55,8 +55,8 @@ After the human's first move, the AI explores about **55,000–64,000** position
 
 | File | Description |
 |---|---|
-| `tictactoe.py` | Game logic (board, win/draw detection, Minimax) and the terminal game |
-| `tictactoe_gui.py` | Tkinter GUI that imports the game logic from `tictactoe.py` |
+| `TicTacToe_28.py` | Game logic (board, win/draw detection, Minimax) and the terminal game |
+| `tictactoe_gui.py` | Tkinter GUI that imports the game logic from `TicTacToe_28.py` |
 
 ### Main functions
 
